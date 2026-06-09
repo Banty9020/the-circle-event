@@ -1,0 +1,12 @@
+back end st ----------  
+
+cd backend
+.\venv\Scripts\activate
+uvicorn server:app --reload --port 8000
+
+
+
+front end st -----------
+
+cd frontend
+yarn start
